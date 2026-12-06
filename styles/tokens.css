@@ -1,0 +1,2 @@
+:root{--bg:#090a0c;--surface:#151619;--text:#efeeeb;--muted:#9da0a6;--gold:#c8aa78;--border:#ffffff1c;--gutter:6vw;--section-space:120px;--reveal-duration:700ms;--switch-duration:200ms}
+@media(max-width:700px){:root{--gutter:22px;--section-space:76px}}

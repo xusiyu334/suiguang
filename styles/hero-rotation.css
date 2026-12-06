@@ -1,0 +1,19 @@
+/* Source perspective and reflections are retained in the alpha video. */
+#hero .hero-rotation{position:absolute;width:min(70vw,1080px);right:0;top:44%;aspect-ratio:864/480;z-index:1;pointer-events:none;transform:translateY(-50%) scale(var(--rotation-scale,1));transform-origin:70% 50%;opacity:var(--rotation-opacity,1);filter:drop-shadow(var(--shadow-x,0px) 18px 18px #0007);will-change:transform;isolation:isolate}
+#hero .hero-rotation.is-in-front{z-index:3}
+#hero .hero-rotation>img,#hero .hero-rotation>video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border:0;background:transparent}
+#hero .hero-rotation>video{opacity:0}
+#hero .hero-rotation.video-ready>video{opacity:1}
+#hero .hero-rotation.video-ready>img{opacity:0}
+#hero .hero-brand,#hero .hero-bottom{position:relative;z-index:4}
+#hero .hero-layout{grid-template-columns:.95fr 1.5fr}
+#hero .hero-copy{pointer-events:auto}
+@media(max-width:700px){#hero .hero-layout{padding-bottom:36vw;min-height:510px}#hero .hero-rotation{width:94vw;right:-3vw;top:64%;transform-origin:70% 50%}#hero .hero-copy{align-self:stretch}#hero .hero-bottom{margin-top:22px}}
+@media(prefers-reduced-motion:reduce){#hero .hero-rotation{transform:translateY(-50%) scale(1)!important;opacity:1!important;will-change:auto}#hero .hero-rotation>video{display:none}#hero .hero-rotation>img{opacity:1!important}}
+
+
+#hero .hero-rotation.motion-ready{transition:opacity 600ms ease}
+#hero .hero-rotation.is-resetting{opacity:0!important}
+@media(min-width:701px) and (max-width:900px){#hero .hero-rotation{width:82vw;right:-2vw;top:52%}}
+
+

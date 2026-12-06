@@ -1,0 +1,5 @@
+/* The source logo includes a dark rectangular presentation background.
+   Luminance-based alpha removes only that dark backing at render time.
+   Geometry, typography and original silver/gold RGB remain unchanged. */
+.brand-filter-defs{position:absolute;overflow:hidden;pointer-events:none}
+.brand img,.hero-brand img,.closing-logo{filter:url(#suiguang-brand-alpha);border:0;outline:0;box-shadow:none;background:transparent}
